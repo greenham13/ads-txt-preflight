@@ -48,3 +48,5 @@ For sites using Rocket Sloth, the [setup guide](https://rocketsloth.ai/skill.md)
 ## Use
 
 You may copy and run this skill and its comparison script for your own projects, including commercial sites. Skill directories may index and distribute these files with this notice. This permission applies only to the files in this repository. The check comes without a warranty.
+
+We submitted this skill to [Claude Code Marketplaces](https://www.claudemarketplace.net/skills/ads-txt-preflight) in exchange for this link. The page may be unavailable during review.
