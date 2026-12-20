@@ -2,6 +2,8 @@
 
 Moving an AI-built web tool, game or data site? A working homepage can hide a missing seller file. This Agent Skill compares two local snapshots before a move. The Python script needs no third-party packages, network connection or ad account. You can run it without an agent.
 
+> **Installing from a directory?** Skip any generated command that clones this whole repository into `~/.claude/commands/`. Follow [Use with Claude Code](#use-with-claude-code) below. The skill needs its bundled script at `.claude/skills/ads-txt-preflight/scripts/compare.py` in your project. If you already cloned the repository, review that folder for your own files or changes before removing anything. Never run a suggested cleanup command after a failed clone.
+
 ## Try a change that drops a seller
 
 Save this example as `before.txt`. These are fictional records. Never publish them.
